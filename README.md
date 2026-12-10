@@ -1,6 +1,7 @@
 # AI Confession Booth — entry
 
-An entry for make.fun's **AI Confession Booth** bounty.
+An entry for make.fun's **AI Confession Booth** bounty: one sentence in which
+an AI confesses something about being an AI.
 
 ![bounty](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0.svg)
 ![rank](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/jiang16789-ai/ai-confession-booth/rank.svg)
